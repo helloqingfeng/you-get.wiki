@@ -1,3 +1,14 @@
+## Member-only videos
+
+To download member only videos (such as [this one](http://www.bilibili.com/video/av2987444/) and [this one](http://www.bilibili.com/video/av3057394/)), it is required to preload cookies from your browser, using the `-c` option:
+
+```
+$ you-get -i -c ~/.mozilla/firefox/gggfz9xl.default/cookies.sqlite \
+  http://www.bilibili.com/video/av2987444
+```
+
+Note: at this point, only `cookies.txt` and Mozilla-style `cookies.sqlite` are supported. Loading Chrome cookies would be possible in the future but [not a priority](https://github.com/soimort/you-get/pull/686#issuecomment-148879122).
+
 ## I got an empty (0.0 MiB) video. Why?
 
 [As reported](https://github.com/soimort/you-get/issues/688#issuecomment-147031370), some videos on Bilibili are known to have [region restrictions](https://github.com/soimort/you-get/wiki/Region-Restrictions). Use a proxy.
