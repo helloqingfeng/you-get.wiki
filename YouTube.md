@@ -3,7 +3,7 @@
 To select quality and format of a YouTube video, run `you-get` first with `-i` to see all available options:
 
 ```
-λ  you-get-develop [develop] ./you-get -i 'https://www.youtube.com/watch?v=A6g0ncregRc'
+$ you-get -i 'https://www.youtube.com/watch?v=A6g0ncregRc'
 site:                YouTube
 title:               蘇打綠 sodagreen -【痛快的哀艷】痛快版 Official Music Video
 streams:             # Available quality and codecs
