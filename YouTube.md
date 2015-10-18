@@ -10,13 +10,13 @@ streams:             # Available quality and codecs
     [ DASH ] ____________________________________
     - itag:          248
       container:     webm
-      quality:       1920 x 1080
+      quality:       1920x1080
       size:          125.9 MiB (132040628 bytes)
     # download-with: you-get --itag=248 [URL]
 
     - itag:          137
       container:     mp4
-      quality:       1920 x 1080
+      quality:       1920x1080
       size:          181.0 MiB (189779336 bytes)
     # download-with: you-get --itag=137 [URL]
 
