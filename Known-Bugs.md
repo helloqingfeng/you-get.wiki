@@ -11,7 +11,8 @@ Totally (or almost totally) broken:
   * [#447](https://github.com/soimort/you-get/issues/447)
 * **Sina**
   * [#500](https://github.com/soimort/you-get/issues/500)
-
+* **56**
+  * [#720](https://github.com/soimort/you-get/issues/720)
 Partly broken, suboptimal solution exists:
 
 * **Youku** (incomplete download)
