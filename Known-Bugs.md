@@ -10,12 +10,6 @@ Totally (or almost totally) broken:
 * **Sina**
   * [#500](https://github.com/soimort/you-get/issues/500)
 
-Partly broken, suboptimal solution exists:
-
-* **Youku** (incomplete download)
-  * [#390](https://github.com/soimort/you-get/issues/390), [#451](https://github.com/soimort/you-get/issues/451), [#595](https://github.com/soimort/you-get/issues/595)
-  * Solution: [#463](https://github.com/soimort/you-get/pull/463)
-
 Somebody may have a solution, confirming or waiting for pull requests:
 
 * **Kankan** (new site support)
