@@ -1,8 +1,6 @@
 
 Totally (or almost totally) broken:
 
-* **Acfun**
-  * [#776](https://github.com/soimort/you-get/issues/776)
 * **Baidu**
   * [#558](https://github.com/soimort/you-get/issues/558), [#571](https://github.com/soimort/you-get/issues/571)
 * **CNTV**
